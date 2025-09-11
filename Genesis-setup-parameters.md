@@ -12,6 +12,7 @@ Use these ENV variables to setup genesis container.
 | CUSTOM_PARAMETERS                | empty         | Used to specify validator's command line parameters.                                                                                                                                         |
 | **blockchain setup parameters**  |
 | GLOBAL_ID                        | -217          | Negative value means a test instance of the blockchain.                                                                                                                                      |
+| CUSTOM_CONFIG_SMC_URL            | empty         | URL to a plain-text new config-code.fif smart-contract. Used to override the default TON blockchain configuration smart-contract during genesis creation. |
 | BLOCKCHAIN_INITIAL_BALANCE       | 5000000000    | Total initial/minted balance of the whole blockchain stored in master wallet (main-wallet.pk).                                                                                               |
 | MAX_VALIDATORS                   | 1000          | Maximum number of validators per this blockchain.                                                                                                                                            |
 | MAX_MAIN_VALIDATORS              | 100           | Maximum number of main validators per this blockchain.                                                                                                                                       |
