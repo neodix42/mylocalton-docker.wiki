@@ -46,19 +46,19 @@ Use these ENV variables to setup genesis container.
 | VERSION_CAPABILITIES             | 11             | Blockchain version.                                                                                                                                                                          |
 | BIT_PRICE_PER_SECOND             | 1             | Bit's price per second in nano coins.                                                                                                                                                        |
 | CELL_PRICE_PER_SECOND            | 500           | Cell's price per second in nano coins.                                                                                                                                                       |
-| BIT_PRICE_PER_SECOND_MC          | 1000          | Bit's price per second in nano coins in masterchain..                                                                                                                                        |
-| CELL_PRICE_PER_SECOND_MC         | 500000        | Cell's price per second in nano coins in masterchain..                                                                                                                                       |
-| VALIDATORS_MASTERCHAIN_NUM       | 1           | |
-| VALIDATORS_PER_SHARD             | 1           | |
-| BLOCK_LIMIT_MULTIPLIER             | 1           | |
-| BLOCK_SIZE_UNDERLOAD_KB             | 256           | |
-| BLOCK_SIZE_SOFT_KB             | 1024           | |
-| BLOCK_SIZE_HARD_KB             | 2048           | |
-| BLOCK_GAS_LIMIT_UNDERLOAD             | 2000000           | |
-| BLOCK_GAS_LIMIT_SOFT             | 10000000           | |
-| BLOCK_GAS_LIMIT_HARD             | 20000000           | |
+| BIT_PRICE_PER_SECOND_MC          | 1000          | Bit's price per second in nano coins in masterchain.                                                                                                                                        |
+| CELL_PRICE_PER_SECOND_MC         | 500000        | Cell's price per second in nano coins in masterchain.                                                                                                                                       |
+| VALIDATORS_MASTERCHAIN_NUM       | 1           | Maximum number of validators per masterchain. |
+| VALIDATORS_PER_SHARD             | 1           | Maximum number of validators that can validate a single shard. |
+| BLOCK_LIMIT_MULTIPLIER             | 1           | Each of six below parameters will be multiplied by this parameter. |
+| BLOCK_SIZE_UNDERLOAD_KB             | 256           | Block size underload limit. |
+| BLOCK_SIZE_SOFT_KB             | 1024           | Block size soft limit. |
+| BLOCK_SIZE_HARD_KB             | 2048           | Block size hard limit. |
+| BLOCK_GAS_LIMIT_UNDERLOAD             | 2000000           | Block gas underload limit. |
+| BLOCK_GAS_LIMIT_SOFT             | 10000000           | Block gas soft limit. |
+| BLOCK_GAS_LIMIT_HARD             | 20000000           | Block gas hard limit. |
 | SPAM_RUN             | 0           | Enable network spam. Generates around 250 TPS load. |
-| SPAM_CHAINS             | 10           | |
-| SPAM_HOPS             | 65535           | |
-| SPAM_SPLIT_HOPS             | 7           | |
-| SPAM_DURATION_MINUTES             | 300           | |
+| SPAM_CHAINS             | 10           | Number of parallel chains in retranslator.fc |
+| SPAM_HOPS             | 65535           | Number of hops to perform in retranslator.fc  |
+| SPAM_SPLIT_HOPS             | 7           | Number of splits in retranslator.fc  |
+| SPAM_DURATION_MINUTES             | 300           | The duration of spam process after start. |
