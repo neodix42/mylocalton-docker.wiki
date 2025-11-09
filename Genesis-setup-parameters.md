@@ -57,7 +57,7 @@ Use these ENV variables to setup genesis container.
 | BLOCK_GAS_LIMIT_UNDERLOAD             | 2000000           | |
 | BLOCK_GAS_LIMIT_SOFT             | 10000000           | |
 | BLOCK_GAS_LIMIT_HARD             | 20000000           | |
-| SPAM_RUN             | 0           | |
+| SPAM_RUN             | 0           | Enable network spam. Generates around 250 TPS load. |
 | SPAM_CHAINS             | 10           | |
 | SPAM_HOPS             | 65535           | |
 | SPAM_SPLIT_HOPS             | 7           | |
